@@ -23,8 +23,6 @@ def inspect_pdf(pdf_path: Path) -> None:
                 for row in table:
                     print(row)
 
-                
-
 
 def main() -> None:
     parser = argparse.ArgumentParser()
@@ -34,7 +32,7 @@ def main() -> None:
     
     if not pdf_path.is_file():
         parser.error(f"路径未指向有效文件:{pdf_path}")
-
+        
     inspect_pdf(pdf_path)
 
 
