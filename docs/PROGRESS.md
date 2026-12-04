@@ -38,8 +38,8 @@
 - **Day 5 (12/02 周三)**
   - [x] 手写 `tests/test_api.py`（`pytest` + `TestClient`），覆盖 8 个场景。空白查询参数化后共收集 9 个用例，全部通过
 - **Day 6 (12/03 周四 · 验收与半天休整)**
-  - [ ] 写好 V1 版 `README.md`，确保 `pytest -v` 全绿 + Swagger 手测通过
-  - [ ] 不看代码完成 V1 口述验收（HTTP 状态码、SQL 防注入、PDF 表格坑、BM25 中文分词）；下午休整并开 Week 2 新对话
+  - [x] 写好 V1 版 `README.md`，确保 `pytest -v` 全绿 + Swagger 手测通过
+  - [x] 不看代码完成 V1 口述验收（HTTP 状态码、SQL 防注入、PDF 表格坑、BM25 中文分词）；下午休整并开 Week 2 新对话
 
 ---
 
